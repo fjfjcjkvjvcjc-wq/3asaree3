@@ -6,10 +6,16 @@
 
 **الموقع:** https://3asaree3.pages.dev
 
-لو انت في حاسبات سوهاج، ده هيفرق معاك. الدخول بكود الدعوة، ولو محتاج كود ابعتلي.
+**عن المنصة:** https://3asaree3.pages.dev/guide/3asaree3
+
+## مين اللي عمل المنصة؟
+
+منصة عالسريع من تطوير **محمد خلف (Mohamed Khalaf)**، مؤسس المنصة وطالب بكلية الحاسبات والمعلومات والذكاء الاصطناعي بجامعة سوهاج الأهلية، بالتعاون مع شريكه **سيف الإسلام**.
+
+المنصة مشروع طلابي، ومش الموقع الرسمي للجامعة أو الكلية. المصدر الرسمي للكلية: https://fci.sohag-univ.edu.eg/
 
 ---
 
-منصة طلابية لكلية الحاسبات والمعلومات، جامعة سوهاج الأهلية، مصر.
+منصة طلابية لكلية الحاسبات والمعلومات والذكاء الاصطناعي، جامعة سوهاج الأهلية، مصر.
 
-Study platform for Faculty of Computers and Information students, Sohag National University, Egypt.
+Study platform for the Faculty of Computers and Information and Artificial Intelligence, Sohag National University, Egypt. Founded by Mohamed Khalaf.
