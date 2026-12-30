@@ -4,9 +4,9 @@
 
 مجانية بالكامل.
 
-**الموقع:** https://3asaree3.pages.dev
+**الموقع:** https://3asreee3.com
 
-**عن المنصة:** https://3asaree3.pages.dev/guide/3asaree3
+**عن المنصة:** https://3asreee3.com/guide/3asaree3
 
 ## مين اللي عمل المنصة؟
 
